@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"error-container":"#ffdad6","on-secondary":"#ffffff","on-tertiary":"#ffffff","on-secondary-fixed-variant":"#3f465c","on-tertiary-container":"#1407ad","tertiary-fixed":"#e1e0ff","on-tertiary-fixed":"#07006c","on-primary-container":"#003751","inverse-surface":"#213145","surface-variant":"#d3e4fe","on-secondary-container":"#5c647a","surface-container":"#e5eeff","surface-tint":"#006591","secondary":"#565e74","outline":"#6e7881","on-error":"#ffffff","primary-fixed-dim":"#89ceff","on-primary-fixed":"#001e2f","inverse-on-surface":"#eaf1ff","tertiary":"#494bd6","secondary-fixed":"#dae2fd","outline-variant":"#bec8d2","on-primary-fixed-variant":"#004c6e","on-error-container":"#93000a","on-secondary-fixed":"#131b2e","primary-fixed":"#c9e6ff","inverse-primary":"#89ceff","surface-container-low":"#eff4ff","on-background":"#0b1c30","on-tertiary-fixed-variant":"#2f2ebe","on-surface-variant":"#3e4850","surface-container-highest":"#d3e4fe","surface-bright":"#f8f9ff","on-primary":"#ffffff","error":"#ba1a1a","surface-dim":"#cbdbf5","surface":"#f8f9ff","secondary-fixed-dim":"#bec6e0","tertiary-container":"#8d90ff","tertiary-fixed-dim":"#c0c1ff","on-surface":"#0b1c30","surface-container-lowest":"#ffffff","primary-container":"#0ea5e9","background":"#f8f9ff","primary":"#006591","surface-container-high":"#dce9ff","secondary-container":"#dae2fd"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-xs":"0.25rem","space-sm":"0.5rem","margin":"2rem","space-lg":"1.5rem","margin-mobile":"1rem","space-xl":"2.5rem","space-md":"1rem","gutter-mobile":"1rem","gutter":"1.5rem"},fontFamily:{"headline-md":["Inter"],"headline-lg":["Inter"],"headline-lg-mobile":["Inter"],"body-lg":["Inter"],"display-lg-mobile":["Inter"],"body-md":["Inter"],"label-ui":["Inter"],"display-lg":["Inter"],"headline-sm":["Inter"],"label-code":["JetBrains Mono"],"code-body":["JetBrains Mono"]},fontSize:{"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-lg-mobile":["26px",{"lineHeight":"34px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"26px","letterSpacing":"-0.005em","fontWeight":"400"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-md":["14px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"400"}],"label-ui":["12px",{"lineHeight":"16px","letterSpacing":"0.04em","fontWeight":"600"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.03em","fontWeight":"700"}],"headline-sm":["18px",{"lineHeight":"26px","letterSpacing":"0em","fontWeight":"600"}],"label-code":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"code-body":["13.5px",{"lineHeight":"22px","letterSpacing":"-0.01em","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface min-h-screen flex flex-col"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 w-full px-gutter flex items-center justify-between"><div class="flex items-center gap-space-md"><img alt="NetCore Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCOD2-Tq40f2voz1I_bDOjcodMsWbA94BblvC47AQh_YJB1RyJp1lh6J031Ac9uW-2fPcXAXCcyChGuqyi7Rx4dxFZJfpLU6s85_y3_CEBIZwGytjzxWjsvPRE5qEoKCcgMLEGox1nZPQIIsaVa0rVEN-3guJNAFkQ7HIcMcoodoEcxFqLNiSqkRui2vTB1jtWDQXqOFQyc45PuaKFJpdF2nAbDNiBwcHw7yeK0N6yV"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">Portal Educativo: Redes y Telecomunicaciones</span><span class="font-label-ui text-label-ui text-on-surface-variant leading-none mt-1">Ciclo Formativo Profesional • Arquitectura &amp; Protocolos</span></div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-xs px-space-sm py-1 rounded-full bg-surface-container"><span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span><span class="font-label-code text-label-code text-on-surface-variant">TELEMETRÍA: ACTIVA</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><div class="flex-1 w-full pt-16 flex"><main class="flex-1 min-w-0 bg-surface px-gutter py-space-xl"><div class="flex flex-col w-full">
+<!-- Top View Selector & Global Dossier Control Banner -->
+<div class="w-full bg-surface-container-lowest rounded-xl p-space-md shadow-sm mb-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex flex-col gap-1 w-full md:w-auto">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-ui text-label-ui text-primary uppercase tracking-wider">COMPENDIO COMPLETO / VISTA INTEGRAL ALL-IN-ONE</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-label-code text-label-code text-on-surface-variant">L1-L7 FULL STACK</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Documentación técnica unificada: Módulos 01 a 05 consolidados en lienzo continuo con anclaje sincrónico.
+      </p>
+</div>
+<!-- Mode switchers & actions -->
+<div class="flex items-center flex-wrap gap-space-sm w-full md:w-auto justify-end">
+<div class="inline-flex p-1 bg-surface-container rounded-lg font-label-ui text-label-ui">
+<button class="px-3 py-1 rounded text-on-surface-variant hover:text-on-surface transition-colors" onclick="alert('Modo páginas modulares disponible en el índice del shell.')">Páginas 01 a 05</button>
+<button class="px-3 py-1 rounded bg-primary text-on-primary shadow-sm font-semibold">Vista Todo-en-Uno</button>
+</div>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-variant transition-colors flex items-center gap-1.5 font-label-ui text-label-ui" onclick="window.print()">
+<span class="material-symbols-outlined text-[16px]">picture_as_pdf</span>
+<span>Guardar Dossier (PDF)</span>
+</button>
+</div>
+</div>
+<!-- Technical Identifiers Ribbon -->
+<div class="w-full grid grid-cols-2 md:grid-cols-4 gap-space-sm mb-space-xl">
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex flex-col shadow-sm">
+<span class="font-label-code text-label-code text-on-surface-variant">PROTOCOLO NÚCLEO</span>
+<span class="font-headline-sm text-headline-sm text-primary">TCP/IP v4 &amp; v6</span>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex flex-col shadow-sm">
+<span class="font-label-code text-label-code text-on-surface-variant">ESTÁNDAR ARQUITECTURA</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">IEEE 802.3 / IETF RFCs</span>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex flex-col shadow-sm">
+<span class="font-label-code text-label-code text-on-surface-variant">RESOLUCIÓN &amp; RUTA</span>
+<span class="font-headline-sm text-headline-sm text-tertiary">CIDR + DNS BIND9</span>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex flex-col shadow-sm">
+<span class="font-label-code text-label-code text-on-surface-variant">ESTADO TELEMETRÍA</span>
+<span class="font-headline-sm text-headline-sm text-primary flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span> EN VIVO: 0ms LOSS
+      </span>
+</div>
+</div>
+<!-- Main Multi-section Flow Container with Quick Floating In-Canvas Nav for Mobile/Tablet -->
+<div class="relative w-full flex flex-col gap-space-xl">
+<!-- Quick Section Navigator (Pills) -->
+<div class="sticky top-16 z-30 bg-surface/95 backdrop-blur-md py-space-xs flex items-center gap-space-xs overflow-x-auto shadow-sm rounded-xl px-space-sm mb-space-sm">
+<span class="font-label-code text-label-code text-on-surface-variant px-2 shrink-0">SALTO RÁPIDO:</span>
+<a class="px-3 py-1 rounded-full bg-surface-container text-on-surface hover:bg-primary hover:text-on-primary transition-all font-label-code text-label-code shrink-0" href="#sec-01">01. INICIO</a>
+<a class="px-3 py-1 rounded-full bg-surface-container text-on-surface hover:bg-primary hover:text-on-primary transition-all font-label-code text-label-code shrink-0" href="#sec-02">02. IMPACTO</a>
+<a class="px-3 py-1 rounded-full bg-surface-container text-on-surface hover:bg-primary hover:text-on-primary transition-all font-label-code text-label-code shrink-0" href="#sec-03">03. PRÁCTICAS CLI</a>
+<a class="px-3 py-1 rounded-full bg-surface-container text-on-surface hover:bg-primary hover:text-on-primary transition-all font-label-code text-label-code shrink-0" href="#sec-04">04. FUNDAMENTOS</a>
+<a class="px-3 py-1 rounded-full bg-surface-container text-on-surface hover:bg-primary hover:text-on-primary transition-all font-label-code text-label-code shrink-0" href="#sec-05">05. TOOLSET</a>
+</div>
+<!-- ============================================================== -->
+<!-- SECCIÓN 01: PRESENTACIÓN Y EQUIPO (#sec-01) -->
+<!-- ============================================================== -->
+<section class="scroll-mt-28 flex flex-col gap-space-lg bg-surface-container-lowest rounded-xl p-space-lg shadow-sm" id="sec-01">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-code text-label-code">SECCIÓN 01 // OVERVIEW</span>
+<span class="font-label-code text-label-code text-on-surface-variant">RFC 791 / RFC 793 BASE</span>
+</div>
+<h2 class="font-display-lg text-display-lg text-on-surface tracking-tight">Fundamentos de Conectividad y Protocolo TCP/IP</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1 max-w-3xl">
+            Módulo teórico-práctico integral sobre diseño topológico, segmentación lógica, resolución de nombres y diagnóstico determinista en redes de datos empresariales.
+          </p>
+</div>
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col shrink-0 min-w-[200px]">
+<span class="font-label-ui text-label-ui text-on-surface-variant">ESTADO DE LABORATORIO</span>
+<span class="font-headline-sm text-headline-sm text-primary flex items-center gap-1.5 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">lan</span> ENLACE VERIFICADO
+          </span>
+<span class="font-label-code text-label-code text-on-surface-variant mt-1">Host test: 192.168.1.50/24</span>
+</div>
+</div>
+<!-- Project Metadata Card Grid -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-sm bg-surface-container-low p-space-md rounded-xl">
+<div class="flex flex-col">
+<span class="font-label-code text-label-code text-on-surface-variant">ASIGNATURA</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Sistema Operativo</span>
+<span class="font-label-ui text-label-ui text-on-surface-variant mt-0.5">Comisión 3A • 2º Semestre</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-code text-label-code text-on-surface-variant">DOCENTE / TUTOR</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Alvaro Atabilo</span>
+<span class="font-label-ui text-label-ui text-on-surface-variant mt-0.5">Cátedra Redes y Telemática</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-code text-label-code text-on-surface-variant">PERÍODO ACADÉMICO</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Noviembre 2026</span>
+<span class="font-label-ui text-label-ui text-on-surface-variant mt-0.5">Versión Compendio 2.4</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-code text-label-code text-on-surface-variant">MODALIDAD</span>
+<span class="font-headline-sm text-headline-sm text-primary">Taller de Laboratorio</span>
+<span class="font-label-ui text-label-ui text-on-surface-variant mt-0.5">Simulación Packet Tracer + CLI</span>
+</div>
+</div>
+<!-- Team Members Grid (4 Specialists) -->
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface">Equipo de Especialistas y Responsabilidades Técnicas</h3>
+<span class="font-label-code text-label-code text-on-surface-variant">NODO: 4 INTEGRANTES ACTIVOS</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Member 1 -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-code text-label-code text-primary bg-primary-fixed px-2 py-0.5 rounded-full">ROL 01</span>
+<span class="material-symbols-outlined text-primary text-[20px]">hub</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Alexis Pacheco</h4>
+<p class="font-label-ui text-label-ui text-on-surface-variant mt-0.5 mb-2">Coordinador General de Enlace</p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Configuración IP (IPv4 &amp; IPv6), asignación dinámica DHCP, diseño de esquemas de redundancia y validación de sintaxis en nodos centrales.
+              </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between font-label-code text-label-code text-on-surface-variant">
+<span>Módulo: IPv4/IPv6</span>
+<span class="text-primary font-bold">Activo</span>
+</div>
+</div>
+<!-- Member 2 -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-code text-label-code text-tertiary bg-tertiary-fixed px-2 py-0.5 rounded-full">ROL 02</span>
+<span class="material-symbols-outlined text-tertiary text-[20px]">account_tree</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Ciro Araya</h4>
+<p class="font-label-ui text-label-ui text-on-surface-variant mt-0.5 mb-2">Arquitecto de Subredes &amp; VLSM</p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Cálculo de máscaras de subred de longitud variable, agregación de prefijos CIDR, delimitación de dominios de difusión y optimización de hosts.
+              </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between font-label-code text-label-code text-on-surface-variant">
+<span>Módulo: VLSM/CIDR</span>
+<span class="text-tertiary font-bold">Activo</span>
+</div>
+</div>
+<!-- Member 3 -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-code text-label-code text-secondary bg-secondary-fixed px-2 py-0.5 rounded-full">ROL 03</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">dns</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Nicolás Morales</h4>
+<p class="font-label-ui text-label-ui text-on-surface-variant mt-0.5 mb-2">Ingeniero de Gateway &amp; DNS</p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Topología de puerta de enlace predeterminada, pasarelas redundantes (VRRP), reenvío recursivo BIND y análisis de zonas directas e inversas.
+              </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between font-label-code text-label-code text-on-surface-variant">
+<span>Módulo: Gateway/DNS</span>
+<span class="text-secondary font-bold">Activo</span>
+</div>
+</div>
+<!-- Member 4 -->
+<div class="bg-surface-container-low rounded-xl p-space-md flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-code text-label-code text-primary bg-primary-fixed px-2 py-0.5 rounded-full">ROL 04</span>
+<span class="material-symbols-outlined text-primary text-[20px]">troubleshoot</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Matías Valenzuela</h4>
+<p class="font-label-ui text-label-ui text-on-surface-variant mt-0.5 mb-2">Especialista en Diagnóstico CLI</p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Captura de tráfico en tiempo real, medición de RTT e ICMP, trazado de saltos asimétricos, análisis de sockets activos y depuración de errores.
+              </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between font-label-code text-label-code text-on-surface-variant">
+<span>Módulo: Telemetría CLI</span>
+<span class="text-primary font-bold">Activo</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Six Key Modular Pillars Overview -->
+<div>
+<span class="font-label-ui text-label-ui text-on-surface-variant uppercase tracking-wider mb-2 block">Alcance Curricular: 6 Ejes Técnicos</span>
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-space-sm">
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col">
+<span class="font-label-code text-label-code text-primary">01. IP ADDR</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Dirección IP</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px] leading-tight mt-1">Identidad global y local lógica única.</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col">
+<span class="font-label-code text-label-code text-primary">02. MASK</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Máscara Subred</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px] leading-tight mt-1">División Red/Host y ámbito de broadcast.</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col">
+<span class="font-label-code text-label-code text-primary">03. GATEWAY</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Default GW</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px] leading-tight mt-1">Ruta por defecto hacia redes externas.</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col">
+<span class="font-label-code text-label-code text-primary">04. DNS</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Servidor DNS</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px] leading-tight mt-1">Traducción FQDN a datagramas IP.</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col">
+<span class="font-label-code text-label-code text-primary">05. STACK</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Modelo TCP/IP</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px] leading-tight mt-1">Capas 1 a 4 con encapsulación continua.</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col">
+<span class="font-label-code text-label-code text-primary">06. DIAGNOSTIC</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Telemetría CLI</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px] leading-tight mt-1">Sondeos deterministas Ping, Tracert, ARP.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ============================================================== -->
+<!-- SECCIÓN 02: IMPORTANCIA Y CONTEXTO (#sec-02) -->
+<!-- ============================================================== -->
+<section class="scroll-mt-28 flex flex-col gap-space-lg bg-surface-container-lowest rounded-xl p-space-lg shadow-sm" id="sec-02">
+<div class="flex items-center justify-between">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-code text-label-code">SECCIÓN 02 // IMPACTO TÉCNICO</span>
+<span class="font-label-code text-label-code text-on-surface-variant">DISPONIBILIDAD &amp; INTERNETWORKING</span>
+</div>
+<h2 class="font-display-lg text-display-lg text-on-surface tracking-tight">¿Por qué es Fundamental Dominar Direccionamiento y TCP/IP?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1 max-w-3xl">
+            Toda interacción digital contemporánea depende de un plano de conmutación determinista. Un solo bit erróneo en una máscara o gateway desmorona arquitecturas multinube enteras.
+          </p>
+</div>
+</div>
+<!-- 3 Pilares Críticos -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-on-primary mb-space-sm shadow-sm">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">1. Enrutamiento &amp; Cero Colisiones</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+              El esquema unicast garantiza que cada paquete llegue al destino físico previsto. Sin direccionamiento estricto surgen tormentas de difusión, duplicación de IPs y bucles de Capa 2 / Capa 3 que saturan enlaces troncales.
+            </p>
+</div>
+<div class="mt-space-md bg-surface-container px-space-sm py-1 rounded text-[12px] font-label-code text-primary">
+            Métrica: 0% Duplicados en ARP Cache
+          </div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-lg bg-tertiary flex items-center justify-center text-on-tertiary mb-space-sm shadow-sm">
+<span class="material-symbols-outlined text-[24px]">public</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">2. Interoperabilidad Global</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+              El Gateway predeterminado actúa como el traductor de fronteras de enrutamiento. Permite que dispositivos locales hablen con nodos autónomos en Internet (BGP) sin necesidad de conocer la topología completa del planeta.
+            </p>
+</div>
+<div class="mt-space-md bg-surface-container px-space-sm py-1 rounded text-[12px] font-label-code text-tertiary">
+            Métrica: Próximo salto Next-Hop &lt; 1ms
+          </div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col justify-between">
+<div>
+<div class="w-10 h-10 rounded-lg bg-secondary flex items-center justify-center text-on-secondary mb-space-sm shadow-sm">
+<span class="material-symbols-outlined text-[24px]">speed</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">3. Resolución Ágil con DNS</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+              Los humanos recuerdan nombres, las máquinas enrutan por enteros binarios. La jerarquía de zonas DNS es la capa de abstracción más crítica; una falla de DNS equivale a una caída total del servicio para el usuario final.
+            </p>
+</div>
+<div class="mt-space-md bg-surface-container px-space-sm py-1 rounded text-[12px] font-label-code text-secondary">
+            Métrica: Tiempo respuesta DNS &lt; 15ms
+          </div>
+</div>
+</div>
+<!-- Casos Reales y Coste de Mala Configuración -->
+<div class="flex flex-col gap-space-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface">Casos Críticos: El Impacto de Configuraciones Defectuosas</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-low p-space-md rounded-xl">
+<div class="flex items-center gap-2 mb-2 text-error">
+<span class="material-symbols-outlined text-[20px]">warning</span>
+<span class="font-label-code text-label-code">CASO A // IP DUPLICADA</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Conflicto ARP y Caída Intermitente</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              Dos servidores configurados estáticamente con <code class="font-label-code text-primary">192.168.1.10</code>. El switch conmuta marcos alternadamente provocando el envenenamiento mutuo de tablas ARP y una pérdida de paquetes del 55%.
+            </p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl">
+<div class="flex items-center gap-2 mb-2 text-primary">
+<span class="material-symbols-outlined text-[20px]">sync_problem</span>
+<span class="font-label-code text-label-code">CASO B // LA PARADOJA CAPA 1</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">LED Verde sin Acceso a la Red Externa</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              El puerto Ethernet parpadea ("Cable conectado"), pero el gateway está en otra subred o el DNS apunta a una IP inexistente. El sistema reporta "Sin Conexión a Internet".
+            </p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl">
+<div class="flex items-center gap-2 mb-2 text-tertiary">
+<span class="material-symbols-outlined text-[20px]">trending_down</span>
+<span class="font-label-code text-label-code">CASO C // REDUCCIÓN DE MTTR</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Diagnóstico Determinista: -82% Tiempo</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+              La aplicación sistemática del sondeo en 4 pasos (Loopback → Gateway → IP Pública → DNS) reduce el tiempo medio de resolución de incidencias de 45 minutos a sólo 8 minutos.
+            </p>
+</div>
+</div>
+<!-- Comparative Table: Error vs Corregido -->
+<div class="mt-space-sm overflow-x-auto bg-surface-container-low rounded-xl p-space-sm">
+<table class="w-full text-left font-body-md text-body-md">
+<thead>
+<tr class="bg-surface-container font-label-code text-label-code text-on-surface">
+<th class="p-space-sm rounded-l">Parámetro</th>
+<th class="p-space-sm">Valor Erróneo (Falla Reportada)</th>
+<th class="p-space-sm">Valor Corregido (Topología Óptima)</th>
+<th class="p-space-sm rounded-r">Impacto Operativo</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container font-code-body text-code-body">
+<tr>
+<td class="p-space-sm font-semibold text-on-surface">Máscara Subred Host</td>
+<td class="p-space-sm text-error">255.255.0.0 (/16 en red /24)</td>
+<td class="p-space-sm text-primary">255.255.255.0 (/24)</td>
+<td class="p-space-sm font-body-md text-on-surface-variant">Evita envíos directos ARP a hosts remotos.</td>
+</tr>
+<tr>
+<td class="p-space-sm font-semibold text-on-surface">Default Gateway</td>
+<td class="p-space-sm text-error">192.168.2.1 (Subred distinta)</td>
+<td class="p-space-sm text-primary">192.168.1.1 (Misma subred)</td>
+<td class="p-space-sm font-body-md text-on-surface-variant">El host puede resolver la MAC de la pasarela.</td>
+</tr>
+<tr>
+<td class="p-space-sm font-semibold text-on-surface">Servidor DNS Primario</td>
+<td class="p-space-sm text-error">127.0.0.1 (Sin daemon local)</td>
+<td class="p-space-sm text-primary">1.1.1.1 / 8.8.8.8 (Recursivos)</td>
+<td class="p-space-sm font-body-md text-on-surface-variant">Resolución FQDN inmediata con caching eficiente.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Telemetry Flow: El Viaje de un Paquete -->
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface">El Viaje de un Paquete de Red: Del Clic al Servidor Destino</h3>
+<span class="font-label-code text-label-code text-primary">5 ETAPAS SUCESIVAS</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-5 gap-space-sm">
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col relative">
+<span class="font-label-code text-label-code text-primary font-bold">PASO 01</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Petición HTTP</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px] mt-1">El navegador genera solicitud GET hacia un FQDN.</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col relative">
+<span class="font-label-code text-label-code text-primary font-bold">PASO 02</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Consulta DNS</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px] mt-1">Envía datagrama UDP 53 para obtener IP destino.</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col relative">
+<span class="font-label-code text-label-code text-primary font-bold">PASO 03</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Encapsulado L4/L3</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px] mt-1">Segmento TCP handshake + cabecera IP con TTL.</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col relative">
+<span class="font-label-code text-label-code text-primary font-bold">PASO 04</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Default Gateway</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px] mt-1">Trama Ethernet entregada a la MAC del router.</span>
+</div>
+<div class="bg-surface-container p-space-sm rounded-lg flex flex-col relative">
+<span class="font-label-code text-label-code text-primary font-bold">PASO 05</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Rutas BGP / ACK</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px] mt-1">Tránsito WAN hasta destino y retorno de respuesta.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ============================================================== -->
+<!-- SECCIÓN 03: DIAGNÓSTICO Y PRÁCTICAS CLI (#sec-03) -->
+<!-- ============================================================== -->
+<section class="scroll-mt-28 flex flex-col gap-space-lg bg-surface-container-lowest rounded-xl p-space-lg shadow-sm" id="sec-03">
+<div class="flex items-center justify-between">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-code text-label-code">SECCIÓN 03 // LABORATORIO CLI</span>
+<span class="font-label-code text-label-code text-on-surface-variant">COMANDOS DETERMINISTAS</span>
+</div>
+<h2 class="font-display-lg text-display-lg text-on-surface tracking-tight">Competencias Prácticas: Configuración y Diagnóstico</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1 max-w-3xl">
+            Simulación y ejecución de comandos esenciales en consolas de terminal para aislar anomalías en capas física, de enlace, de red y de transporte.
+          </p>
+</div>
+</div>
+<!-- 4 Metas Operativas -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-sm">
+<div class="bg-surface-container p-space-md rounded-lg flex flex-col">
+<span class="font-label-code text-label-code text-primary">META 01</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Asignación IP &amp; DHCP</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px] mt-1">Inspección de concesiones y rangos de dirección.</span>
+</div>
+<div class="bg-surface-container p-space-md rounded-lg flex flex-col">
+<span class="font-label-code text-label-code text-primary">META 02</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Inspección Interfaces</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px] mt-1">Lectura de MTU, estado UP/DOWN y direcciones MAC.</span>
+</div>
+<div class="bg-surface-container p-space-md rounded-lg flex flex-col">
+<span class="font-label-code text-label-code text-primary">META 03</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Disponibilidad &amp; RTT</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px] mt-1">Pruebas ICMP con análisis de latencia y jitter.</span>
+</div>
+<div class="bg-surface-container p-space-md rounded-lg flex flex-col">
+<span class="font-label-code text-label-code text-primary">META 04</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-1">Rastreo Topológico</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px] mt-1">Detección de cuellos de botella mediante salto TTL.</span>
+</div>
+</div>
+<!-- Simuladores de Consola CLI (3 Ventanas Interactivas) -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-md">
+<!-- Terminal 1: ipconfig /all -->
+<div class="bg-inverse-surface text-inverse-on-surface rounded-xl p-space-md shadow-md flex flex-col">
+<div class="flex items-center justify-between pb-space-xs border-b border-white/10 mb-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-error inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-primary-container inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-tertiary-container inline-block"></span>
+<span class="font-label-code text-label-code text-white/70 ml-2">cmd.exe - ipconfig</span>
+</div>
+<button class="text-white/60 hover:text-white font-label-code text-[11px] flex items-center gap-1" onclick="navigator.clipboard.writeText('ipconfig /all')">
+<span class="material-symbols-outlined text-[14px]">content_copy</span> COPIAR
+            </button>
+</div>
+<pre class="font-code-body text-code-body text-white/90 overflow-x-auto whitespace-pre leading-relaxed"><span class="text-primary-container">C:\Users\Admin&gt;</span> ipconfig /all
+
+Configuración IP de Windows:
+  Nombre de host . . . . . . . : LAB-STATION-01
+  Sufijo DNS principal . . . . : telem.local
+
+Adaptador Ethernet Ethernet0:
+  Estado de los medios . . . . : Conectado
+  Dirección física . . . . . . : 00-1A-2B-3C-4D-5E
+  DHCP habilitado. . . . . . . : Sí
+  Dirección IPv4. . . . . . . : <span class="text-primary-container font-semibold">192.168.1.50</span>(Preferido)
+  Máscara de subred . . . . . : <span class="text-primary-container">255.255.255.0</span>
+  Puerta de enlace predet. . . : <span class="text-tertiary-container font-semibold">192.168.1.1</span>
+  Servidor DHCP . . . . . . . : 192.168.1.1
+  Servidores DNS . . . . . . . : <span class="text-primary-container">1.1.1.1</span>, 8.8.8.8
+          </pre>
+<div class="mt-auto pt-space-xs font-label-code text-[11px] text-white/60">
+            Valores verificados en adaptador físico Gigabit.
+          </div>
+</div>
+<!-- Terminal 2: ping 8.8.8.8 -->
+<div class="bg-inverse-surface text-inverse-on-surface rounded-xl p-space-md shadow-md flex flex-col">
+<div class="flex items-center justify-between pb-space-xs border-b border-white/10 mb-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-error inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-primary-container inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-tertiary-container inline-block"></span>
+<span class="font-label-code text-label-code text-white/70 ml-2">cmd.exe - ping</span>
+</div>
+<button class="text-white/60 hover:text-white font-label-code text-[11px] flex items-center gap-1" onclick="navigator.clipboard.writeText('ping 8.8.8.8')">
+<span class="material-symbols-outlined text-[14px]">content_copy</span> COPIAR
+            </button>
+</div>
+<pre class="font-code-body text-code-body text-white/90 overflow-x-auto whitespace-pre leading-relaxed"><span class="text-primary-container">C:\Users\Admin&gt;</span> ping 8.8.8.8
+
+Haciendo ping a 8.8.8.8 con 32 bytes:
+Respuesta desde 8.8.8.8: bytes=32 tiempo=11ms TTL=117
+Respuesta desde 8.8.8.8: bytes=32 tiempo=10ms TTL=117
+Respuesta desde 8.8.8.8: bytes=32 tiempo=12ms TTL=117
+Respuesta desde 8.8.8.8: bytes=32 tiempo=11ms TTL=117
+
+Estadísticas de ping para 8.8.8.8:
+  Paquetes: enviados = 4, recibidos = 4, <span class="text-primary-container font-semibold">perdidos = 0</span> (0% perdidos),
+Tiempos aproximados en ms:
+  Mínimo = 10ms, Máximo = 12ms, <span class="text-tertiary-container font-semibold">Media = 11ms</span>
+          </pre>
+<div class="mt-auto pt-space-xs font-label-code text-[11px] text-white/60">
+            ICMP Echo Reply estable. Sin fluctuación de latencia.
+          </div>
+</div>
+<!-- Terminal 3: tracert 142.250.200.14 -->
+<div class="bg-inverse-surface text-inverse-on-surface rounded-xl p-space-md shadow-md flex flex-col">
+<div class="flex items-center justify-between pb-space-xs border-b border-white/10 mb-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-error inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-primary-container inline-block"></span>
+<span class="w-3 h-3 rounded-full bg-tertiary-container inline-block"></span>
+<span class="font-label-code text-label-code text-white/70 ml-2">cmd.exe - tracert</span>
+</div>
+<button class="text-white/60 hover:text-white font-label-code text-[11px] flex items-center gap-1" onclick="navigator.clipboard.writeText('tracert 142.250.200.14')">
+<span class="material-symbols-outlined text-[14px]">content_copy</span> COPIAR
+            </button>
+</div>
+<pre class="font-code-body text-code-body text-white/90 overflow-x-auto whitespace-pre leading-relaxed"><span class="text-primary-container">C:\Users\Admin&gt;</span> tracert 142.250.200.14
+
+Traza a 142.250.200.14 [google.cl]
+sobre un máximo de 30 saltos:
+  1    &lt;1 ms    &lt;1 ms    &lt;1 ms  <span class="text-tertiary-container">192.168.1.1</span>
+  2     2 ms     2 ms     2 ms  10.20.0.1 (ISP Gateway)
+  3     4 ms     5 ms     4 ms  190.160.8.21
+  4     8 ms     7 ms     8 ms  72.14.214.34
+  5    10 ms    11 ms    10 ms  142.250.200.14
+
+<span class="text-primary-container">Traza completa con éxito.</span>
+          </pre>
+<div class="mt-auto pt-space-xs font-label-code text-[11px] text-white/60">
+            5 saltos deterministas sin saltos intermedios descartados (*).
+          </div>
+</div>
+</div>
+<!-- Flujograma Metodológico de Diagnóstico en 4 Pasos -->
+<div class="bg-surface-container-low p-space-md rounded-xl">
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Metodología de Aislamiento de Fallas en 4 Pasos Deterministas</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+          Siga la secuencia jerárquica de abajo hacia arriba. Si una prueba falla, no avance a la siguiente: el problema se ubica en ese nivel específico.
+        </p>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-sm">
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex flex-col shadow-sm">
+<span class="font-label-code text-label-code text-primary font-bold">FASE 1 // LOCAL</span>
+<span class="font-code-body text-code-body font-semibold text-on-surface mt-1">ping 127.0.0.1</span>
+<p class="font-body-md text-body-md text-on-surface-variant text-[12px] mt-1">
+              Verifica que la pila de protocolos TCP/IP interna del sistema operativo y los drivers de red estén cargados correctamente.
+            </p>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex flex-col shadow-sm">
+<span class="font-label-code text-label-code text-primary font-bold">FASE 2 // ENLACE</span>
+<span class="font-code-body text-code-body font-semibold text-on-surface mt-1">ping 192.168.1.1</span>
+<p class="font-body-md text-body-md text-on-surface-variant text-[12px] mt-1">
+              Comprueba el enlace físico, cable UTP, switch de acceso y la interfaz local del router de borde (Default Gateway).
+            </p>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex flex-col shadow-sm">
+<span class="font-label-code text-label-code text-primary font-bold">FASE 3 // WAN / ISP</span>
+<span class="font-code-body text-code-body font-semibold text-on-surface mt-1">ping 8.8.8.8</span>
+<p class="font-body-md text-body-md text-on-surface-variant text-[12px] mt-1">
+              Confirma salida a Internet y enrutamiento global sin depender del servicio de resolución de nombres.
+            </p>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex flex-col shadow-sm">
+<span class="font-label-code text-label-code text-primary font-bold">FASE 4 // APLICACIÓN</span>
+<span class="font-code-body text-code-body font-semibold text-on-surface mt-1">ping google.com</span>
+<p class="font-body-md text-body-md text-on-surface-variant text-[12px] mt-1">
+              Valida la configuración de los servidores DNS y la resolución completa de nombres de dominio en Capa 7.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- ============================================================== -->
+<!-- SECCIÓN 04: FUNDAMENTOS TÉCNICOS (#sec-04) -->
+<!-- ============================================================== -->
+<section class="scroll-mt-28 flex flex-col gap-space-lg bg-surface-container-lowest rounded-xl p-space-lg shadow-sm" id="sec-04">
+<div class="flex items-center justify-between">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-code text-label-code">SECCIÓN 04 // ARQUITECTURA DE DATOS</span>
+<span class="font-label-code text-label-code text-on-surface-variant">BIT-LEVEL ANALYSIS</span>
+</div>
+<h2 class="font-display-lg text-display-lg text-on-surface tracking-tight">Fundamentos Técnicos: Conceptos, Características y Operación</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1 max-w-3xl">
+            Desglose matemático de las estructuras lógicas de direccionamiento binario, datagramas IPv4 y diseño de redes sin clases (CIDR).
+          </p>
+</div>
+</div>
+<!-- 3 Columnas Fundamentales -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<div class="bg-surface-container-low p-space-md rounded-xl">
+<span class="font-label-code text-label-code text-primary">CAPA 3 VS CAPA 2</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1">Identificador Lógico Global</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+            A diferencia de la dirección física MAC (grabada en la ROM del NIC), la dirección IP es jerárquica y reconfigurable. Define en qué segmento geográfico o virtual reside el host para permitir el encaminamiento interred.
+          </p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl">
+<span class="font-label-code text-label-code text-tertiary">ESPACIO DE MEMORIA</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1">32 Bits vs 128 Bits</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+            IPv4 proporciona ~4.294 millones de direcciones (RFC 791). La mitigación histórica de su agotamiento incluye RFC 1918 (bloques privados 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16) y la adopción universal de IPv6.
+          </p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl">
+<span class="font-label-code text-label-code text-secondary">FORMATO DATAGRAMA</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mt-1">Estructura Red &amp; Host ID</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">
+            La máscara delimita los bits dedicados a la red (prefijo) y los asignables a los dispositivos finales. La cabecera IPv4 estándar comprende 20 bytes fijos que incluyen campos como TTL, Protocolo, Checksum y Direcciones Origen/Destino.
+          </p>
+</div>
+</div>
+<!-- Disección Binaria Interactiva de un Octeto IPv4 -->
+<div class="bg-surface-container-low p-space-md rounded-xl">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-xs mb-space-sm">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Disección Binaria: Representación Ponderada de una Dirección IPv4</h3>
+<span class="font-label-code text-label-code text-primary">EJEMPLO EN VIVO: 192.168.10.15 / 24</span>
+</div>
+<span class="font-label-ui text-label-ui text-on-surface-variant">Suma de potencias en base 2 (128 + 64 + 32 + 16 + 8 + 4 + 2 + 1)</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-sm">
+<!-- Octeto 1 -->
+<div class="bg-surface-container-lowest p-space-sm rounded-lg shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant font-label-code text-label-code mb-1">
+<span>Octeto 1</span>
+<span class="text-primary font-bold">192</span>
+</div>
+<div class="font-code-body text-code-body tracking-widest text-primary font-bold text-center py-1 bg-surface-container rounded">
+              1 1 0 0 0 0 0 0
+            </div>
+<span class="font-label-code text-[11px] text-on-surface-variant block mt-1 text-center">128 + 64 = 192</span>
+</div>
+<!-- Octeto 2 -->
+<div class="bg-surface-container-lowest p-space-sm rounded-lg shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant font-label-code text-label-code mb-1">
+<span>Octeto 2</span>
+<span class="text-primary font-bold">168</span>
+</div>
+<div class="font-code-body text-code-body tracking-widest text-primary font-bold text-center py-1 bg-surface-container rounded">
+              1 0 1 0 1 0 0 0
+            </div>
+<span class="font-label-code text-[11px] text-on-surface-variant block mt-1 text-center">128 + 32 + 8 = 168</span>
+</div>
+<!-- Octeto 3 -->
+<div class="bg-surface-container-lowest p-space-sm rounded-lg shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant font-label-code text-label-code mb-1">
+<span>Octeto 3</span>
+<span class="text-primary font-bold">10</span>
+</div>
+<div class="font-code-body text-code-body tracking-widest text-primary font-bold text-center py-1 bg-surface-container rounded">
+              0 0 0 0 1 0 1 0
+            </div>
+<span class="font-label-code text-[11px] text-on-surface-variant block mt-1 text-center">8 + 2 = 10</span>
+</div>
+<!-- Octeto 4 -->
+<div class="bg-surface-container-lowest p-space-sm rounded-lg shadow-sm">
+<div class="flex items-center justify-between text-on-surface-variant font-label-code text-label-code mb-1">
+<span>Octeto 4</span>
+<span class="text-tertiary font-bold">15 (Host)</span>
+</div>
+<div class="font-code-body text-code-body tracking-widest text-tertiary font-bold text-center py-1 bg-surface-container rounded">
+              0 0 0 0 1 1 1 1
+            </div>
+<span class="font-label-code text-[11px] text-on-surface-variant block mt-1 text-center">8 + 4 + 2 + 1 = 15</span>
+</div>
+</div>
+<div class="mt-space-md p-space-sm bg-surface-container rounded-lg flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary">data_object</span>
+<div class="flex flex-col">
+<span class="font-label-ui text-label-ui text-on-surface-variant">OPERACIÓN LÓGICA 'AND' PARA OBTENER NETWORK ID</span>
+<span class="font-code-body text-code-body font-bold text-on-surface">192.168.10.15 AND 255.255.255.0 = 192.168.10.0 (Dirección de Red)</span>
+</div>
+</div>
+<span class="px-3 py-1 rounded bg-surface-container-lowest font-label-code text-label-code text-primary shadow-sm">Broadcast: 192.168.10.255</span>
+</div>
+</div>
+</section>
+<!-- ============================================================== -->
+<!-- SECCIÓN 05: HERRAMIENTAS, COMANDOS Y RECURSOS (#sec-05) -->
+<!-- ============================================================== -->
+<section class="scroll-mt-28 flex flex-col gap-space-lg bg-surface-container-lowest rounded-xl p-space-lg shadow-sm" id="sec-05">
+<div class="flex items-center justify-between">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-code text-label-code">SECCIÓN 05 // TOOLSET &amp; DOCUMENTACIÓN</span>
+<span class="font-label-code text-label-code text-on-surface-variant">RECURSOS OPERACIONALES</span>
+</div>
+<h2 class="font-display-lg text-display-lg text-on-surface tracking-tight">Herramientas: Software, Consola CLI y Recursos Técnicos</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1 max-w-3xl">
+            Catálogo consolidado de utilidades de ingeniería, sintaxis de consola para Windows/Linux y estándares oficiales RFC para consulta permanente.
+          </p>
+</div>
+</div>
+<!-- Specialized Software Stack Cards -->
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-sm">Ecosistema de Software Recomendado</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-code text-label-code text-primary bg-primary-fixed px-2 py-0.5 rounded-full">SNIFFER L2-L7</span>
+<span class="material-symbols-outlined text-primary text-[20px]">filter_alt</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Wireshark</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                Analizador de paquetes de código abierto por excelencia. Inspecciona tramas Ethernet, decodifica apretones de manos TCP (SYN, ACK) y examina cargas útiles.
+              </p>
+</div>
+<div class="mt-space-md pt-space-xs font-label-code text-label-code text-on-surface-variant">
+              Filtro clave: <code class="text-primary font-bold">tcp.port == 80 || dns</code>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-code text-label-code text-tertiary bg-tertiary-fixed px-2 py-0.5 rounded-full">SIMULADOR</span>
+<span class="material-symbols-outlined text-tertiary text-[20px]">schema</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Cisco Packet Tracer</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                Entorno interactivo para diseñar topologías LAN/WAN complejas, simular conmutación STP, VLANs 802.1Q y configurar routers Cisco IOS.
+              </p>
+</div>
+<div class="mt-space-md pt-space-xs font-label-code text-label-code text-on-surface-variant">
+              Modo: Simulación paso a paso PDU
+            </div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-code text-label-code text-secondary bg-secondary-fixed px-2 py-0.5 rounded-full">AUDITORÍA</span>
+<span class="material-symbols-outlined text-secondary text-[20px]">radar</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Nmap Security</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                Escáner de puertos de red y exploración de vulnerabilidades. Determina qué servicios escuchan (SYN Stealth, UDP) e identifica sistemas operativos.
+              </p>
+</div>
+<div class="mt-space-md pt-space-xs font-label-code text-label-code text-on-surface-variant">
+              Comando: <code class="text-secondary font-bold">nmap -sS -O 192.168.1.0/24</code>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-code text-label-code text-primary bg-primary-fixed px-2 py-0.5 rounded-full">TERMINAL SSH</span>
+<span class="material-symbols-outlined text-primary text-[20px]">terminal</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">PuTTY / Termius</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                Clientes de emulación de terminal para sesiones SSHv2 y puertos serie (RS-232 / consola de administración fuera de banda de routers y switches).
+              </p>
+</div>
+<div class="mt-space-md pt-space-xs font-label-code text-label-code text-on-surface-variant">
+              Puerto seguro: <code class="text-primary font-bold">TCP 22 (SSH)</code>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick-Copy CLI Reference Table -->
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-sm">Comandos de Consola Esenciales (Copia Rápida)</h3>
+<div class="bg-surface-container-low rounded-xl p-space-md">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-sm">
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex items-center justify-between shadow-sm">
+<div class="flex flex-col min-w-0 pr-2">
+<span class="font-code-body text-code-body font-bold text-primary truncate">ipconfig /all | ip addr</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px]">Ver interfaces y parámetros IP</span>
+</div>
+<button class="p-1 rounded bg-surface-container text-on-surface hover:text-primary shrink-0" onclick="navigator.clipboard.writeText('ipconfig /all')" title="Copiar">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex items-center justify-between shadow-sm">
+<div class="flex flex-col min-w-0 pr-2">
+<span class="font-code-body text-code-body font-bold text-primary truncate">ping -t 192.168.1.1</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px]">Eco ICMP sostenido a Gateway</span>
+</div>
+<button class="p-1 rounded bg-surface-container text-on-surface hover:text-primary shrink-0" onclick="navigator.clipboard.writeText('ping -t 192.168.1.1')" title="Copiar">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex items-center justify-between shadow-sm">
+<div class="flex flex-col min-w-0 pr-2">
+<span class="font-code-body text-code-body font-bold text-primary truncate">tracert -d 8.8.8.8</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px]">Trazado de ruta sin resolver DNS</span>
+</div>
+<button class="p-1 rounded bg-surface-container text-on-surface hover:text-primary shrink-0" onclick="navigator.clipboard.writeText('tracert -d 8.8.8.8')" title="Copiar">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex items-center justify-between shadow-sm">
+<div class="flex flex-col min-w-0 pr-2">
+<span class="font-code-body text-code-body font-bold text-primary truncate">nslookup google.com</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px]">Consulta directa a servidores DNS</span>
+</div>
+<button class="p-1 rounded bg-surface-container text-on-surface hover:text-primary shrink-0" onclick="navigator.clipboard.writeText('nslookup google.com')" title="Copiar">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex items-center justify-between shadow-sm">
+<div class="flex flex-col min-w-0 pr-2">
+<span class="font-code-body text-code-body font-bold text-primary truncate">netstat -ano | ss -tulpn</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px]">Listado de sockets y puertos TCP/UDP</span>
+</div>
+<button class="p-1 rounded bg-surface-container text-on-surface hover:text-primary shrink-0" onclick="navigator.clipboard.writeText('netstat -ano')" title="Copiar">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex items-center justify-between shadow-sm">
+<div class="flex flex-col min-w-0 pr-2">
+<span class="font-code-body text-code-body font-bold text-primary truncate">arp -a</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-[12px]">Inspección de tabla de mapeo IP-MAC</span>
+</div>
+<button class="p-1 rounded bg-surface-container text-on-surface hover:text-primary shrink-0" onclick="navigator.clipboard.writeText('arp -a')" title="Copiar">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Standards & CheatSheets -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- CIDR Quick CheatSheet -->
+<div class="bg-surface-container-low p-space-md rounded-xl">
+<div class="flex items-center justify-between mb-2">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">CheatSheet CIDR / VLSM Rápido</h4>
+<span class="font-label-code text-label-code text-primary">/24 A /30</span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-md text-body-md">
+<thead>
+<tr class="font-label-code text-label-code text-on-surface-variant bg-surface-container">
+<th class="p-2 rounded-l">Prefijo</th>
+<th class="p-2">Máscara Decimal</th>
+<th class="p-2">Hosts Útiles</th>
+<th class="p-2 rounded-r">Propósito Típico</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container font-code-body text-code-body">
+<tr>
+<td class="p-2 text-primary font-bold">/24</td>
+<td class="p-2">255.255.255.0</td>
+<td class="p-2">254</td>
+<td class="p-2 font-body-md text-[12px]">Subred LAN estándar de oficina</td>
+</tr>
+<tr>
+<td class="p-2 text-primary font-bold">/26</td>
+<td class="p-2">255.255.255.192</td>
+<td class="p-2">62</td>
+<td class="p-2 font-body-md text-[12px]">Segmentos departamentales</td>
+</tr>
+<tr>
+<td class="p-2 text-primary font-bold">/28</td>
+<td class="p-2">255.255.255.240</td>
+<td class="p-2">14</td>
+<td class="p-2 font-body-md text-[12px]">Granjas de servidores DMZ</td>
+</tr>
+<tr>
+<td class="p-2 text-primary font-bold">/29</td>
+<td class="p-2">255.255.255.248</td>
+<td class="p-2">6</td>
+<td class="p-2 font-body-md text-[12px]">Rango de IPs públicas estáticas</td>
+</tr>
+<tr>
+<td class="p-2 text-primary font-bold">/30</td>
+<td class="p-2">255.255.255.252</td>
+<td class="p-2">2</td>
+<td class="p-2 font-body-md text-[12px]">Enlaces WAN punto a punto</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- RFC Official Standards -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-2">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Estándares IETF &amp; RFCs Oficiales</h4>
+<span class="font-label-code text-label-code text-tertiary">NORMAS NÚCLEO</span>
+</div>
+<div class="flex flex-col gap-2">
+<div class="p-2 bg-surface-container-lowest rounded-lg flex items-center justify-between shadow-sm">
+<span class="font-code-body text-code-body font-bold text-primary">RFC 791</span>
+<span class="font-body-md text-body-md text-on-surface">Internet Protocol (IPv4 Specification)</span>
+<span class="font-label-code text-label-code text-on-surface-variant">STD 5</span>
+</div>
+<div class="p-2 bg-surface-container-lowest rounded-lg flex items-center justify-between shadow-sm">
+<span class="font-code-body text-code-body font-bold text-primary">RFC 793</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Transmission Control Protocol (TCP)</span>
+<span class="font-label-code text-label-code text-on-surface-variant">STD 7</span>
+</div>
+<div class="p-2 bg-surface-container-lowest rounded-lg flex items-center justify-between shadow-sm">
+<span class="font-code-body text-code-body font-bold text-primary">RFC 1918</span>
+<span class="font-body-md text-body-md text-on-surface">Address Allocation for Private Internets</span>
+<span class="font-label-code text-label-code text-on-surface-variant">BCP 5</span>
+</div>
+<div class="p-2 bg-surface-container-lowest rounded-lg flex items-center justify-between shadow-sm">
+<span class="font-code-body text-code-body font-bold text-primary">RFC 1035</span>
+<span class="font-body-md text-body-md text-on-surface">Domain Names - Implementation &amp; Spec</span>
+<span class="font-label-code text-label-code text-on-surface-variant">STD 13</span>
+</div>
+</div>
+</div>
+<div class="mt-space-md flex items-center justify-between pt-space-xs">
+<span class="font-label-ui text-label-ui text-on-surface-variant">Dossier oficial para examen de certificación</span>
+<button class="px-3 py-1 rounded bg-primary text-on-primary font-label-ui text-label-ui flex items-center gap-1 shadow-sm" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+<span class="material-symbols-outlined text-[16px]">arrow_upward</span> Volver Arriba
+            </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Global Floating Action Button: Scroll To Top (Sticky in viewport) -->
+<div class="fixed bottom-6 right-6 z-40">
+<button aria-label="Volver arriba" class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition-all" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+<span class="material-symbols-outlined text-[24px]">vertical_align_top</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Dynamic Smooth Scroll & Active Sidebar Anchor Highlighting Script -->
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('aside nav a[href^="#"], .sticky a[href^="#"]');
+
+    function highlightNavigation() {
+      const scrollY = window.pageYOffset;
+      sections.forEach(function (current) {
+        const sectionHeight = current.offsetHeight;
+        const sectionTop = current.offsetTop - 140;
+        const sectionId = current.getAttribute('id');
+
+        if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+          navLinks.forEach(function (link) {
+            if (link.getAttribute('href') === '#' + sectionId) {
+              link.classList.add('bg-primary-container', 'text-on-primary-container', 'font-semibold');
+              link.classList.remove('text-on-surface-variant');
+            } else if (link.getAttribute('href').startsWith('#sec-')) {
+              link.classList.remove('bg-primary-container', 'text-on-primary-container', 'font-semibold');
+              link.classList.add('text-on-surface-variant');
+            }
+          });
+        }
+      });
+    }
+
+    window.addEventListener('scroll', highlightNavigation);
+  });
+</script></main><aside class="w-80 shrink-0 hidden lg:block sticky top-16 h-[calc(100vh-4rem)] bg-surface-container-low p-space-lg overflow-y-auto"><div class="flex items-center justify-between pb-space-sm mb-space-md"><span class="font-label-ui text-label-ui text-on-surface-variant uppercase tracking-wider">Índice del Módulo</span><span class="font-label-code text-label-code text-primary bg-primary-fixed px-2 py-0.5 rounded-full">v2.4.0</span></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-sm"><a class="flex flex-col p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="presentacion-equipo" href="#"><div class="flex items-center justify-between mb-1"><span class="font-label-code text-label-code text-on-surface-variant group-hover:text-primary">01. INICIO</span><span class="font-label-ui text-label-ui text-on-surface-variant">Base</span></div><span class="font-body-md text-body-md leading-tight">Presentación &amp; Equipo</span></a><a class="flex flex-col p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="importancia-contexto" href="#"><div class="flex items-center justify-between mb-1"><span class="font-label-code text-label-code text-on-surface-variant group-hover:text-primary">02. IMPACTO</span><span class="font-label-ui text-label-ui text-on-surface-variant">Relevancia</span></div><span class="font-body-md text-body-md leading-tight">Importancia &amp; Contexto</span></a><a class="flex flex-col p-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all group" data-path="practicas-aprendizaje" href="#"><div class="flex items-center justify-between mb-1"><span class="font-label-code text-label-code text-on-surface-variant group-hover:text-primary">03. TALLER</span><span class="font-label-ui text-label-ui text-on-surface-variant">Laboratorio</span></div><span class="font-body-md text-body-md leading-tight">¿Qué aprenderás? Prácticas</span></a></nav><div class="mt-space-xl pt-space-md bg-surface-container-lowest rounded-xl p-space-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex items-center gap-2 mb-2"><span class="material-symbols-outlined text-primary text-[18px]">terminal</span><span class="font-headline-sm text-headline-sm text-on-surface">Terminal de Diagnóstico</span></div><p class="font-body-md text-body-md text-on-surface-variant mb-space-sm">Monitorización continua de paquetes y estados de interfaz local.</p><div class="bg-surface-container px-space-sm py-1.5 rounded-lg font-label-code text-label-code text-on-surface flex items-center justify-between"><span>CIDR /24 Calc</span><span class="text-primary font-bold">254 Hosts</span></div></div></aside></div><footer class="w-full bg-surface-container-low py-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="w-full px-gutter flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm"><span class="font-headline-sm text-headline-sm text-on-surface">Departamento de Telecomunicaciones &amp; Telemática</span><span class="text-on-surface-variant hidden md:inline">•</span><span class="font-body-md text-body-md text-on-surface-variant">Uso Exclusivo Académico</span></div><div class="flex flex-wrap items-center gap-space-xs"><span class="px-2 py-0.5 rounded-full bg-surface-container font-label-code text-label-code text-on-surface-variant">TCP/IP</span><span class="px-2 py-0.5 rounded-full bg-surface-container font-label-code text-label-code text-on-surface-variant">IPv4/IPv6</span><span class="px-2 py-0.5 rounded-full bg-surface-container font-label-code text-label-code text-on-surface-variant">OSPF &amp; BGP</span><span class="px-2 py-0.5 rounded-full bg-surface-container font-label-code text-label-code text-on-surface-variant">Diagnóstico de Redes</span></div></div></footer>
+</body></html>
